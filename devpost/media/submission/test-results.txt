@@ -1,55 +1,55 @@
-Raw results, 29 December 2026. Unedited lines from the Lens Studio log and the test runner. The first every_button run failed because of a mistake in the test, see QA.md.
+Raw results, 29 December 2026. Lines from the Lens Studio log, with a long repeated prefix cut, and from the test runner. The first every_button run failed because of a mistake in the test, see QA.md.
 
 == LEAF, tracked hand ==
-I 17:03:22.132 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.001s]RUNS: lesson_with_hand with args: []
-I 17:03:35.310 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 13.187s]PASSED: lesson_with_hand
-I 17:06:38.158 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.001s]RUNS: every_button_with_hand with args: []
-I 17:06:49.214 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
-I 17:06:56.462 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
-I 17:07:05.068 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] E [DefaultLeafScenarioManager] [ 26.911s]FAILED: every_button_with_hand - AssertionError: Expected: "true" - Received: "false"
-I 17:07:26.798 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: every_button_with_hand with args: []
-I 17:07:37.495 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
-I 17:07:44.792 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
-I 17:07:53.382 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in two-gaps
-I 17:08:04.650 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press replay
-I 17:08:21.179 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press next
-I 17:08:36.456 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press undo
-I 17:08:53.688 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press again
-I 17:08:58.062 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press outage
-I 17:09:05.293 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in replay
-I 17:09:07.428 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press stop
-I 17:09:11.096 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in diagnose
-I 17:09:13.248 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press watch
-I 17:09:15.972 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press stop
-I 17:09:18.730 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press leave
-I 17:09:22.412 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press outage
-I 17:09:46.806 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
-I 17:09:49.506 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press move
-I 17:10:05.847 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press restart
-I 17:10:06.399 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:75] [deadzone] 15 presses worked, 0 missed releases reported by LEAF: Skip lesson, Re-record, Replay, Next: three relays, Undo, Replay finale, New outage, Stop replay, Watch again, Stop replay, Leave, New outage, Re-record, Move city, Start over
-I 17:10:06.404 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [159.607s]PASSED: every_button_with_hand
-I 17:10:29.836 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: five_sessions_with_hand with args: []
-I 17:11:53.820 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 1 of 5 done, objects 230
-I 17:13:16.450 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 2 of 5 done, objects 230
-I 17:14:39.242 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 3 of 5 done, objects 230
-I 17:16:01.880 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 4 of 5 done, objects 230
-I 17:17:24.724 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 5 of 5 done, objects 230
-I 17:17:24.730 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [414.895s]PASSED: five_sessions_with_hand
-I 17:17:44.933 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: stray_hand with args: []
-I 17:17:58.283 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 13.351s]PASSED: stray_hand
-I 17:18:02.294 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: press_skip_lesson with args: []
-I 17:18:13.742 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
-I 17:18:14.004 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 11.711s]PASSED: press_skip_lesson
-I 17:18:17.932 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: outage_with_hand with args: []
-I 17:19:03.426 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 45.494s]PASSED: outage_with_hand
-I 17:19:07.310 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: whole_game_with_hand with args: []
-I 17:19:53.880 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 46.570s]PASSED: whole_game_with_hand
+I 17:03:22.132 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.001s]RUNS: lesson_with_hand with args: []
+I 17:03:35.310 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 13.187s]PASSED: lesson_with_hand
+I 17:06:38.158 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.001s]RUNS: every_button_with_hand with args: []
+I 17:06:49.214 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
+I 17:06:56.462 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
+I 17:07:05.068 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] E [DefaultLeafScenarioManager] [ 26.911s]FAILED: every_button_with_hand - AssertionError: Expected: "true" - Received: "false"
+I 17:07:26.798 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: every_button_with_hand with args: []
+I 17:07:37.495 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
+I 17:07:44.792 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
+I 17:07:53.382 [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in two-gaps
+I 17:08:04.650 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press replay
+I 17:08:21.179 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press next
+I 17:08:36.456 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press undo
+I 17:08:53.688 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press again
+I 17:08:58.062 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press outage
+I 17:09:05.293 [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in replay
+I 17:09:07.428 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press stop
+I 17:09:11.096 [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in diagnose
+I 17:09:13.248 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press watch
+I 17:09:15.972 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press stop
+I 17:09:18.730 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press leave
+I 17:09:22.412 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press outage
+I 17:09:46.806 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
+I 17:09:49.506 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press move
+I 17:10:05.847 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press restart
+I 17:10:06.399 [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:75] [deadzone] 15 presses worked, 0 missed releases reported by LEAF: Skip lesson, Re-record, Replay, Next: three relays, Undo, Replay finale, New outage, Stop replay, Watch again, Stop replay, Leave, New outage, Re-record, Move city, Start over
+I 17:10:06.404 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [159.607s]PASSED: every_button_with_hand
+I 17:10:29.836 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: five_sessions_with_hand with args: []
+I 17:11:53.820 [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 1 of 5 done, objects 230
+I 17:13:16.450 [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 2 of 5 done, objects 230
+I 17:14:39.242 [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 3 of 5 done, objects 230
+I 17:16:01.880 [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 4 of 5 done, objects 230
+I 17:17:24.724 [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 5 of 5 done, objects 230
+I 17:17:24.730 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [414.895s]PASSED: five_sessions_with_hand
+I 17:17:44.933 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: stray_hand with args: []
+I 17:17:58.283 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 13.351s]PASSED: stray_hand
+I 17:18:02.294 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: press_skip_lesson with args: []
+I 17:18:13.742 [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
+I 17:18:14.004 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 11.711s]PASSED: press_skip_lesson
+I 17:18:17.932 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: outage_with_hand with args: []
+I 17:19:03.426 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 45.494s]PASSED: outage_with_hand
+I 17:19:07.310 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: whole_game_with_hand with args: []
+I 17:19:53.880 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 46.570s]PASSED: whole_game_with_hand
 
 == Speed, final build ==
-I 17:33:06.339 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Profiling/PerfProbe.ts:131] [probe] 118 visuals, 30 on, 13 city materials
-I 17:33:28.522 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Profiling/PerfProbe.ts:157] [probe] everything: middle 35.0 ms = 28.6 fps, saves 0.0 ms, mean 35.6, slow 5% 40.3, n=242
-I 17:33:28.522 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Profiling/PerfProbe.ts:157] [probe] without anything drawn (118): middle 23.1 ms = 43.3 fps, saves 11.9 ms, mean 24.2, slow 5% 29.9, n=304
-I 17:33:28.523 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Profiling/PerfProbe.ts:160] [probe] finished
+I 17:33:06.339 [Preview 1] [Assets/Profiling/PerfProbe.ts:131] [probe] 118 visuals, 30 on, 13 city materials
+I 17:33:28.522 [Preview 1] [Assets/Profiling/PerfProbe.ts:157] [probe] everything: middle 35.0 ms = 28.6 fps, saves 0.0 ms, mean 35.6, slow 5% 40.3, n=242
+I 17:33:28.522 [Preview 1] [Assets/Profiling/PerfProbe.ts:157] [probe] without anything drawn (118): middle 23.1 ms = 43.3 fps, saves 11.9 ms, mean 24.2, slow 5% 29.9, n=304
+I 17:33:28.523 [Preview 1] [Assets/Profiling/PerfProbe.ts:160] [probe] finished
 
 == Script checker ==
 23 files · 0 error(s) · 0 warning(s) · lifecycle gate: passed
