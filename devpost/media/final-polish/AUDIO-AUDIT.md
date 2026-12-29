@@ -1,5 +1,5 @@
 # Audio audit
-29 December 2026. A script played the whole game once at normal speed, mistakes included, and logged every sound. Then each clip was played alone while Windows' level meter was read. **Nobody has listened: whether it sounds good is still for the creator's ears.** All sounds are original, made by `tools/make-sounds.py`. No copyrighted audio.
+29 December 2026. A script played the whole game once at normal speed, mistakes included, and logged every sound. Then each clip was played alone while Windows' level meter was read. **This audit is a measurement, not a listening test.** The creator has separately confirmed by ear, in an earlier build, that audio playback works. Of the faults found below, the failure sound after the lesson has since been fixed; that fix has not been checked by ear. All sounds are original, made by `tools/make-sounds.py`. No copyrighted audio.
 
 ## Every sound
 All eight play in Preview. The seven clips start within 0.05 s and play to the end at their expected strength.

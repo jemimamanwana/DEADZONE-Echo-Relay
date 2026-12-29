@@ -1,5 +1,5 @@
 # Usability review
-29 December 2026. **This is an expert walk-through, not user testing.** No first-time player has tried DEADZONE. It is based on the captions, their timing in a logged playthrough, and the captures.
+29 December 2026. **This describes the build before the final polish.** The weak points marked below led to the new captions and the bright *New outage* button. **It is an expert walk-through, not user testing.** No first-time player has tried DEADZONE. It is based on the captions, their timing in a logged playthrough, and the captures.
 
 | Can a new player understand... | Verdict | Why |
 |---|---|---|

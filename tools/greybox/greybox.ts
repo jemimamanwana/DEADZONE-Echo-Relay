@@ -1,5 +1,5 @@
 // Kept for the record: the plain-mass prototype that layouts A and B were compared with on 28 Dec 2026. Not part of the Lens.
-// It ran inside CityView, with the GrandPlan.ts of that day; screenshots are in devpost/media/grand-city/greybox.
+// It ran inside CityView, with the GrandPlan.ts of that day.
 /** Plain masses at the right places and heights, for judging a layout before any detail is built. */
 export function buildGreybox(l: Layout): MeshData {
   const b = new Builder(7), m = b.m, box = (x: number, z: number, w: number, h: number, d: number): void => { m.contact = true; b.solid([0.58, 0.62, 0.66]).box(x, 0.18, z, w, h, d); };

@@ -1,4 +1,7 @@
 # DEADZONE — Grand City at blue hour
+
+*A working brief, kept as history. The review captures and ZIP files it asks for are not in the repository.*
+
 ## Final art direction for Claude Code
 
 Implement this alongside DEADZONE-Grand-City.md in the existing SPECS Lens. This brief supersedes earlier preferences for painted resin, bright model edging and exaggerated miniature proportions. Keep the expanded districts, Gaborone-inspired character, river, bridge, hospital and interactive network. If the expansion is underway, finish the active safe checkpoint and integrate these changes into that work. If it is already built, refine it in place. Preserve the working game and prior checkpoints.

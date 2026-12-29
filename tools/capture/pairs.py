@@ -1,3 +1,4 @@
+# Works on local captures that are not in the repository.
 import os,sys
 from PIL import Image,ImageDraw,ImageFont
 R='devpost/media/city-art/'

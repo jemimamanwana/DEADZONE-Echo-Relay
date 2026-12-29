@@ -16,7 +16,7 @@ No video has been recorded yet. This is the shot list.
 | 1:35–1:45 | Light rolls out from the hospital, ambulance arriving. *Whole city online* | Let it breathe. |
 | 1:45–1:50 | Caption: **Shown in Lens Studio Preview. A mouse stands in for the hand.** | "[Your own sentence: what you learned making this.]" |
 
-**Optional ending, about 25 s more** (check the length limit first): press the bright **New outage** button. Show the replay until a red ring opens where a packet is lost, find the damaged relay, the amber dashed way round, then the echo and live hand on the front rings. End on *Your alternative route kept the city connected*, with the red cross still in view. Ready clips of every stage are in `devpost/media/submission/`. For an opening or closing shot, use the complete-city picture there: it is for promotion only, the game itself is played closer.
+**Optional ending, about 25 s more** (check the length limit first): press the bright **New outage** button. Show the replay until a red ring opens where a packet is lost, find the damaged relay, the amber dashed way round, then the echo and live hand on the front rings. End on *Your alternative route kept the city connected*, with the red cross still in view. Ready clips of every level are on the creator's computer, in `devpost/media/submission/clips`, not in the repository. For an opening or closing shot, use the complete-city picture, `devpost/media/submission/01-complete-city.jpg`: it is for promotion only, the game itself is played closer.
 
 **Be upfront about:** it's Preview, not glasses; the mouse stands in for the hand. The on-screen label says so. Don't crop it out.
 

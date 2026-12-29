@@ -1,4 +1,4 @@
-# Submission candidate: pictures and clips
+# Submission candidate: pictures
 29 December 2026. Lens Studio Preview, SPECS 27, Evening Room, 1590 x 1590. **Not glasses.**
 
 **How they were made.** The game itself is unedited: its rules, captions, sounds and drawing. A temporary script moved the stand-in hand from ring to ring at normal speed, because Preview can't take mouse input while it records. It set the starting level of each clip and picked the moment of some stills. It is not in the project any more. The clips have no sound, start with a pause of up to 3 seconds, and recording lowers the frame rate.
@@ -15,5 +15,5 @@ The label *Preview input: mouse stands in for your hand* sits below the city. It
 | `05-signal-lost`, `06-find-the-damaged-relay` | White packets, the red loss ring, the rings to check |
 | `07-alternative-route`, `08-echo-and-live-hand`, `09-city-kept-connected` | The way round, and the relay that stays broken |
 | `before-after/` | Checkpoint 25 beside this build. Same camera and stage; traffic and packets are not at the same instant |
-| `clips/1` to `clips/5` | One clip per level, 19 to 30 s. Kept out of the Git repository for size |
+| Video clips | One per level, 19 to 30 s. Not in the repository, for size |
 | `test-results.txt` | Raw results of the final test round |

@@ -1,4 +1,7 @@
 # DEADZONE — Grand City expansion
+
+*A working brief, kept as history. The review captures and ZIP files it asks for are not in the repository.*
+
 ## Claude Code implementation prompt
 
 Build the next version of the existing DEADZONE — Echo Relay Lens through CLAD and Lens Studio MCP. The player should see a miniature capital city stretching beyond the hospital, with a working downtown, a river crossing and a second neighbourhood that comes alive in the finale. Keep the existing Midnight Circuit colours and handcrafted model character. Make the expansion visible in actual playable Preview. Work through implementation, comparison, refinement and verification.

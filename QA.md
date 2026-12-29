@@ -17,7 +17,7 @@ Last updated 29 December 2026. Lens Studio 5.26, Windows 11. Everything here ran
 | LEAF: tracking lost for 3 s and found again | **Pass** in level 2, during the replay and while looking for the fault. Stage and echoes kept, game time stood still |
 | LEAF: `lesson_with_hand`, `stray_hand`, `whole_game_with_hand`, `outage_with_hand`, `press_skip_lesson` | All pass, one finished run each. `press_skip_lesson` was intermittent before (3 of 6) and nothing was done to fix it, so one pass doesn't settle it |
 | Clean playthrough, logging off, on the saved build | **Pass.** All five levels with injected mouse input. No game log lines, no errors |
-| New visuals | Seen in stills and in one clip per level: `devpost/media/submission/` |
+| New visuals | Seen in stills (`devpost/media/submission/`) and in one clip per level (not in the repository) |
 
 **Failures on the way, for the record.** The first run of the new button scenario failed because its own check read the wrong clock; the check was corrected, not loosened, and the game was not touched. Two LEAF calls timed out while the LEAF panel was opening or after a compile error in the test. About every other injected mouse press still sticks and needs a second press; the 15 tracked-hand presses did not.
 
@@ -26,12 +26,15 @@ Last updated 29 December 2026. Lens Studio 5.26, Windows 11. Everything here ran
 **Pacing.** The opening storm lasts 4.2 s instead of 3.2 s, so the lightning caption can be read. No rule changed.
 
 ### Not tested
-Glasses. A first-time player. A real mouse in this round. Any sound by ear: the lesson fix is proven by a test of the real sound code, nobody has listened to it. Tracking loss in the middle of a recording was last tried in Preview on the Grand City build, and is covered by logic tests since.
+Glasses. A first-time player. A real mouse in this round. Tracking loss in the middle of a recording was last tried in Preview on the Grand City build, and is covered by logic tests since.
+
+### Sound: what has been heard and what has not
+The creator has listened to the game in an earlier build and confirmed that audio playback works. The latest sound change, the lesson fix, came after that: it is proven by a test of the real sound code, and has not been checked by ear. When the creator listened, and to which build, was not written down.
 
 ### Known and left alone
 - The storm sound plays on if you press Skip lesson during the storm.
 - Move city is missing on *Whole city online* (approved).
-- `Assets/LeafTests`, `Assets/Profiling`, `Leaf.lspkg` and `Bitmoji 3D.lsc` are test tools the game doesn't use. They are still in the project and add to its size.
+- `Assets/LeafTests`, `Assets/Profiling`, `Leaf.lspkg` and `Bitmoji 3D.lsc` are test tools the game doesn't use. They stay on the creator's decision: removing them has caused compilation problems before.
 
 ## DEADZONE 2.0 (checkpoint 25): two optional levels after the finale
 29 December 2026, SPECS 27 Preview, Evening Room.
@@ -65,7 +68,7 @@ Preview 1, SPECS 27, Evening Room, 2306 x 1590, camera 12 degrees down, same pro
 
 - **The new levels cost no measurable time.** Hiding every line, ring, packet and hand in level 4 saved 0.0 ms.
 - **2.0 is not claimed to be faster.** Nothing was done that should make it faster; the difference is within the drift.
-- **30 fps is not reached** with the approved look: 29.0 at best. Antialiasing x2 passed it in this run, with slightly rougher edges. Two later matched runs gave 29.8 and 30.1 fps, so it lands right at 30 (`devpost/media/final-polish/PERFORMANCE.md`). Not applied; matched pictures are in `devpost/media/antialiasing/`.
+- **30 fps is not reached** with the approved look: 29.0 at best. Antialiasing x2 passed it in this run, with slightly rougher edges. Two later matched runs gave 29.8 and 30.1 fps, so it lands right at 30 (`devpost/media/final-polish/PERFORMANCE.md`). Not applied: the creator chose x4 after comparing matched pictures.
 - Tried and dropped: drawing the city's depth first (3.1 ms **slower**). InteractionKit, ThemeManager, buttons and captions: under 1.5 ms each, not measurable.
 - Objects: 219, up from 174. They are made once at the start and switched off when unused; packets come from a pool of five.
 - Start-up: slowest frame about 1.0 s, while the city is built. No matched figure exists for checkpoint 22.
@@ -338,7 +341,7 @@ These ran with two Previews open, so they are lower than the baseline. The point
 **For the redesign:** aim for no more city geometry than now, and measure again with the city hidden and shown. Moving the city build out of the opening would help the storm most.
 
 ## Not tested
-- Whether sounds are well balanced and pleasant. All eight are now confirmed to play in full in Preview without clipping, by measurement; nobody has listened (`devpost/media/final-polish/AUDIO-AUDIT.md`)
+- Whether sounds are well balanced and pleasant. All eight are now confirmed to play in full in Preview without clipping, by measurement; see `devpost/media/final-polish/AUDIO-AUDIT.md`. The creator has confirmed by ear that playback works, in an earlier build
 - A first-time player. The usability review is an expert walk-through (`devpost/media/final-polish/USABILITY.md`)
 - Walking around the city while an echo plays
 - **Anything on SPECS:** real hand tracking, arm comfort, brightness, text size, anchoring in a real room, performance
@@ -346,7 +349,6 @@ These ran with two Previews open, so they are lower than the baseline. The point
 ## Known issues
 - InteractionKit and UIKit print deprecation warnings at start. They come from the packages.
 - Lens Studio warns that some text and the cursor can't be batched. Harmless here.
-- Design points for the review are listed in `devpost/media/stages/README.md`.
 
 ## Cleanup
 
@@ -360,7 +362,7 @@ These ran with two Previews open, so they are lower than the baseline. The point
 | Hand-position trace in the log | Removed |
 | `logEvents`, `loseTrackingAt` inputs | Kept, both off. The redesign needs them for retesting. |
 
-Copies of everything removed are in `.checkpoints/07-removed-test-tools`.
+Copies of everything removed are in a local checkpoint, not in the repository. Leaf and Bitmoji 3D were added back later for testing.
 
 ## Design-brief criteria
 

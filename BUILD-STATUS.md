@@ -12,19 +12,19 @@
 - Finishing the lesson no longer plays the failure sound.
 - The opening storm is one second longer, so its caption can be read.
 
-Results and gaps: top of [QA.md](QA.md). Pictures and clips: `devpost/media/submission/`. Review ZIP: `DEADZONE-Submission-Candidate-Review.zip` in Downloads.
+Results and gaps: top of [QA.md](QA.md). Pictures: `devpost/media/submission/`. The clips are beside them on the creator's computer only.
 
 ## Next, for the creator
-1. Play it once with sound on. Nobody has listened to it yet.
+1. Finish the first lesson once with sound on. Audio playback was confirmed by the creator in an earlier build; the latest sound fix has not been heard.
 2. Record the video: [DEMO.md](DEMO.md).
 3. Fill in the bracketed parts of `devpost/submission-draft.md` in your own words, and check the Devpost rules and deadline.
-4. Decide whether to publish the repository.
+4. Give the word to publish the repository, and choose a licence for it if others may reuse the code.
 
 ## If the city's shape changes
 Rebake the light, or a test fails: `node --experimental-strip-types --import ./tests/resolve.mjs tools/bake-light.mts`. The shader is edited in `tools/shader/city.glsl`, then `python tools/make-shader.py`.
 
 ## Before submitting
-`Assets/Profiling`, `Assets/LeafTests`, `Leaf.lspkg` and `Bitmoji 3D.lsc` are test tools the scene does not use. Removing them needs the creator's permission, and one playthrough afterwards. Leaving them in does no harm to the game.
+`Assets/Profiling`, `Assets/LeafTests`, `Leaf.lspkg` and `Bitmoji 3D.lsc` are test tools the scene does not use. **Decided 29 December: they stay.** Removing them has caused compilation problems before.
 
 If Lens Studio calls return `InvalidHTTPResponse`, suspect Avast Web Shield. The commands still run; only the reply is lost.
 
@@ -35,4 +35,4 @@ If Lens Studio calls return `InvalidHTTPResponse`, suspect Avast Web Shield. The
 Nothing built so far needs sign-in. Not attempted, and may need an account: sending to glasses and publishing.
 
 ## Repository
-A local Git repository holds the project. It has no remote and nothing was published. `.gitignore` leaves out the local MCP configs (they hold an access token), key files, caches, checkpoints, review packages and working captures.
+A local Git repository holds the project. It has no remote and nothing was published. Every commit was scanned for credentials and personal data. A clean clone passes the 108 logic tests and compiles, using Lens Studio's own type declarations. Not yet done: opening a clean clone in Lens Studio itself. `.gitignore` leaves out the local MCP configs (they hold an access token), key files, caches, checkpoints, review packages and working captures.

@@ -67,4 +67,4 @@ Echo on one front ring, live hand on the other, held for 1.25 s. Then the signal
 - New levels cost no measurable frame time in the old ones.
 
 ## Rollback
-Checkpoint 22 is the submission fallback, fingerprinted before work began. To go back: with the project closed, copy `Assets`, `Packages`, `tests`, `tools`, `Deadzone.esproj` and the documents from `.checkpoints/22-steadier-lines-2.0-groundwork` over the project. Development starts from `23-2.0-development-start`, an identical copy.
+Checkpoint 22 is the submission fallback, fingerprinted before work began. Checkpoints are local copies, not in the repository. To go back: with the project closed, copy `Assets`, `Packages`, `tests`, `tools`, `Deadzone.esproj` and the documents from `.checkpoints/22-steadier-lines-2.0-groundwork` over the project. Development starts from `23-2.0-development-start`, an identical copy.

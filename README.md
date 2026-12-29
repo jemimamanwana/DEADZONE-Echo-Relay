@@ -14,7 +14,7 @@ DEADZONE is an augmented reality puzzle for SPECS, built in Lens Studio. A small
 
 **You need** Lens Studio 5.26 or newer. No glasses, account, paid service or network connection.
 
-1. Clone or download this repository and open `Deadzone.esproj`. The packages it needs are in `Packages/`; Lens Studio rebuilds its own `Cache/` the first time.
+1. Clone or download this repository and open `Deadzone.esproj`. The packages it needs are in `Packages/`; Lens Studio builds its own `Cache/` and `Support/` folders the first time.
 2. In the Preview panel choose **Interactive Preview** with a **SPECS** device.
 3. Click the refresh button. The city appears in front of you, below eye level.
 4. **Look down at it:** right-drag, or hold Shift and move the mouse. W A S D moves you; Q and E go down and up.
@@ -85,7 +85,7 @@ hand or mouse → HandInput → Story → EchoCore / Outage → Network
 | `tests/leaf/`, `Assets/LeafTests/` | The same LEAF scenarios twice: a safe copy, and the one Lens Studio runs |
 | `Assets/Profiling/` | The speed probe. Not used by the scene |
 | `tools/` | Scripts that made the baked light, grain, shader and sounds |
-| `devpost/` | The approved [design brief](devpost/design-brief.md), the write-up and the final pictures. Clips and older working captures stay out of the repository for size, so some links in the history documents point to files that are not here |
+| `devpost/` | The approved [design brief](devpost/design-brief.md), the write-up and the final pictures. Video clips are not in the repository, for size |
 
 More: [DEADZONE-2.0-Architecture.md](DEADZONE-2.0-Architecture.md), [design of levels 4 and 5](DEADZONE-2.0-PLAN.md), [the original spec](ECHO-RELAY.md).
 
@@ -114,13 +114,14 @@ Full results, failures included, are in [QA.md](QA.md).
 - **Never run on real glasses.** Hand tracking, arm comfort, brightness, text size and speed on SPECS are unproven.
 - **Below 30 frames a second in Preview** on the development laptop, at 28.6 in the last measurement.
 - **No first-time player has tested it.** The [usability review](devpost/media/final-polish/USABILITY.md) was a walk-through by its makers.
-- Sounds were checked by measurement, not by ear.
-- The project still contains test tools the game doesn't use (`Assets/LeafTests`, `Assets/Profiling`, `Leaf.lspkg`, `Bitmoji 3D.lsc`).
+- The creator has confirmed by ear that audio playback works, in an earlier build. The latest sound change (no failure sound after the lesson) is covered by an automated test but has not been listened to.
+- The project contains test tools the game doesn't use (`Assets/LeafTests`, `Assets/Profiling`, `Leaf.lspkg`, `Bitmoji 3D.lsc`). They are kept on purpose: removing them has caused compilation problems before.
 - One tracked hand plays at a time, by design.
 - It stores no camera images. An echo is a list of hand positions, kept in memory and dropped on reset.
 
 ## Made with
 - Lens Studio 5.26, InteractionKit and UIKit (Snap / Specs Inc.)
 - The [Barlow](https://github.com/jpt/barlow) typeface by Jeremy Tribby, SIL Open Font License 1.1
-- City, shaders, textures and sounds are original and made by code in this repository. No AI-generated models, images or audio.
+- The environment light (`Echopark.hdr`) comes with Lens Studio's base template
+- City, shaders, city textures and sounds are original and made by code in this repository. No AI-generated models, images or audio.
 - Built with Claude Code and the CLAD plugin, from the creator's own design.

@@ -1,6 +1,6 @@
 # Midnight Circuit: what the redesign changed
 
-27 December 2026. Starting point: checkpoint `07-verified`. The rules of the game are untouched: `EchoCore.ts` is identical, and timing, reach, hand identity, anchoring and recovery are as they were. The original captures in `devpost/media/stages/` are unchanged; the new ones are in `devpost/media/redesign/`.
+27 December 2026. Starting point: checkpoint `07-verified`. The rules of the game are untouched: `EchoCore.ts` is identical, and timing, reach, hand identity, anchoring and recovery are as they were. The captures from this stage are not in the repository.
 
 ## Pass 1: hands
 - Each echo is one solid hand with a clean edge and separate fingers. The stacked outlines and the trail are gone. The palm follows the recorded path exactly.
@@ -33,16 +33,16 @@ It is a prop on the coffee table in the *Sunlit Room* preview. It is absent in *
 
 # City art: what the next pass changed
 
-Starting point: checkpoint `11-pre-city-art`. The rules are still untouched. Pairs are in `devpost/media/city-art/pairs/`.
+Starting point: checkpoint `11-pre-city-art`. The rules are still untouched. The captures are not in the repository.
 
-| Problem seen in a capture | Change | Evidence | Kept? |
-|---|---|---|---|
-| Buildings read as plain glass blocks, all one blue | New architecture, warm paving, roofs, planting | `pairs/01-city-online.jpg` | Yes |
-| Button outlines vanished against the posters | Filled plates, drawn behind the words | `iterations/pass-c-recording-plates-missing.jpg`, `pairs/07-recording-echo.jpg` | Yes |
-| The signal line crossed the hospital's H | Line lifted and bent around it | `iterations/pass-d-arc-crosses-H.jpg`, `pairs/11-hospital-online.jpg` | Yes |
-| Hands covered the hospital and mast | Stand-in hand 15% smaller; 25% was tried and not needed | `iterations/hand-100.jpg`, `hand-085.jpg`, `hand-080.jpg` | Yes |
-| The H faded out during the blackout | Brighter emergency level | `pairs/04-blackout.jpg` | Yes |
-| The two wins looked alike | First win lights the hospital and its relay blocks only | `pairs/hospital-vs-whole-city.jpg` | Yes |
-| The fountain came on last, after the tower | Moved earlier | Not seen on video yet | Pending |
+| Problem seen in a capture | Change | Kept? |
+|---|---|---|
+| Buildings read as plain glass blocks, all one blue | New architecture, warm paving, roofs, planting | Yes |
+| Button outlines vanished against the posters | Filled plates, drawn behind the words | Yes |
+| The signal line crossed the hospital's H | Line lifted and bent around it | Yes |
+| Hands covered the hospital and mast | Stand-in hand 15% smaller; 25% was tried and not needed | Yes |
+| The H faded out during the blackout | Brighter emergency level | Yes |
+| The two wins looked alike | First win lights the hospital and its relay blocks only | Yes |
+| The fountain came on last, after the tower | Moved earlier | Pending |
 
 **Remaining weakness:** in the Sunlit Room, a dark prop on the coffee table shows through the fountain. The paved disc softens it but can't hide it, because a see-through display only adds light and can't cover something dark. The city's edges are also slightly cut off at the sides of the display view.

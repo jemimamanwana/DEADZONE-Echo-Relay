@@ -1,4 +1,4 @@
-"""Before and after, side by side: Grand City (before) against the realism pass (after), same camera, room and state."""
+"""Before and after, side by side: Grand City (before) against the realism pass (after), same camera, room and state. Works on local captures that are not in the repository."""
 import os
 from PIL import Image, ImageDraw, ImageFont
 B, A, O = "devpost/media/grand-city/final/", "devpost/media/realism/final/", "devpost/media/realism/pairs/"

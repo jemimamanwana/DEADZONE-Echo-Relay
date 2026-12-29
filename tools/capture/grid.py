@@ -1,3 +1,4 @@
+# Works on local captures that are not in the repository.
 # grid.py out cell names... : contact sheet of final/ captures. Run from the project folder; `out` is a file path.
 import sys
 from PIL import Image

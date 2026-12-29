@@ -39,6 +39,8 @@ devpost/media/antialiasing/
 devpost/media/city-art/
 devpost/media/final-polish/*
 !devpost/media/final-polish/*.md
+devpost/media/final-polish/README.md
+devpost/media/final-polish/REPOSITORY-CHECK.md
 devpost/media/grand-city/
 devpost/media/realism/*
 !devpost/media/realism/final/
