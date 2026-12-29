@@ -16,3 +16,4 @@ The label *Preview input: mouse stands in for your hand* sits below the city. It
 | `07-alternative-route`, `08-echo-and-live-hand`, `09-city-kept-connected` | The way round, and the relay that stays broken |
 | `before-after/` | Checkpoint 25 beside this build. Same camera and stage; traffic and packets are not at the same instant |
 | `clips/1` to `clips/5` | One clip per level, 19 to 30 s. Kept out of the Git repository for size |
+| `test-results.txt` | Raw results of the final test round |

@@ -1,0 +1,185 @@
+Raw results, 29 December 2026. Unedited lines from the Lens Studio log and the test runner. The first every_button run failed because of a mistake in the test, see QA.md.
+
+== LEAF, tracked hand ==
+I 17:03:22.132 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.001s]RUNS: lesson_with_hand with args: []
+I 17:03:35.310 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 13.187s]PASSED: lesson_with_hand
+I 17:06:38.158 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.001s]RUNS: every_button_with_hand with args: []
+I 17:06:49.214 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
+I 17:06:56.462 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
+I 17:07:05.068 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] E [DefaultLeafScenarioManager] [ 26.911s]FAILED: every_button_with_hand - AssertionError: Expected: "true" - Received: "false"
+I 17:07:26.798 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: every_button_with_hand with args: []
+I 17:07:37.495 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
+I 17:07:44.792 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
+I 17:07:53.382 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in two-gaps
+I 17:08:04.650 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press replay
+I 17:08:21.179 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press next
+I 17:08:36.456 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press undo
+I 17:08:53.688 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press again
+I 17:08:58.062 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press outage
+I 17:09:05.293 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in replay
+I 17:09:07.428 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press stop
+I 17:09:11.096 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:34] [deadzone] tracking lost and found in diagnose
+I 17:09:13.248 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press watch
+I 17:09:15.972 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press stop
+I 17:09:18.730 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press leave
+I 17:09:22.412 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press outage
+I 17:09:46.806 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press rerecord
+I 17:09:49.506 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press move
+I 17:10:05.847 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press restart
+I 17:10:06.399 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/EveryButtonWithHand.ts:75] [deadzone] 15 presses worked, 0 missed releases reported by LEAF: Skip lesson, Re-record, Replay, Next: three relays, Undo, Replay finale, New outage, Stop replay, Watch again, Stop replay, Leave, New outage, Re-record, Move city, Start over
+I 17:10:06.404 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [159.607s]PASSED: every_button_with_hand
+I 17:10:29.836 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: five_sessions_with_hand with args: []
+I 17:11:53.820 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 1 of 5 done, objects 230
+I 17:13:16.450 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 2 of 5 done, objects 230
+I 17:14:39.242 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 3 of 5 done, objects 230
+I 17:16:01.880 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 4 of 5 done, objects 230
+I 17:17:24.724 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/LeafTests/FiveSessionsWithHand.ts:29] [deadzone] session 5 of 5 done, objects 230
+I 17:17:24.730 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [414.895s]PASSED: five_sessions_with_hand
+I 17:17:44.933 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: stray_hand with args: []
+I 17:17:58.283 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 13.351s]PASSED: stray_hand
+I 17:18:02.294 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: press_skip_lesson with args: []
+I 17:18:13.742 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Scripts/DeadzoneMain.ts:215] [deadzone] press skip
+I 17:18:14.004 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 11.711s]PASSED: press_skip_lesson
+I 17:18:17.932 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: outage_with_hand with args: []
+I 17:19:03.426 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 45.494s]PASSED: outage_with_hand
+I 17:19:07.310 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [  0.000s]RUNS: whole_game_with_hand with args: []
+I 17:19:53.880 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:147] I [DefaultLeafScenarioManager] [ 46.570s]PASSED: whole_game_with_hand
+
+== Speed, final build ==
+I 17:33:06.339 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Profiling/PerfProbe.ts:131] [probe] 118 visuals, 30 on, 13 city materials
+I 17:33:28.522 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Profiling/PerfProbe.ts:157] [probe] everything: middle 35.0 ms = 28.6 fps, saves 0.0 ms, mean 35.6, slow 5% 40.3, n=242
+I 17:33:28.522 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Profiling/PerfProbe.ts:157] [probe] without anything drawn (118): middle 23.1 ms = 43.3 fps, saves 11.9 ms, mean 24.2, slow 5% 29.9, n=304
+I 17:33:28.523 C:\Snapchat\Dev\temp\StudioKit\LensPreview\Src\Worker\PreviewWorker.cpp:1109 (@Es::Preview::PreviewWorker #9) Es::Preview::PreviewWorker::onSceneCreated::::operator()] [Preview 1] [Assets/Profiling/PerfProbe.ts:160] [probe] finished
+
+== Script checker ==
+23 files · 0 error(s) · 0 warning(s) · lifecycle gate: passed
+
+== Logic tests ==
+city vertices 51053 triangles 30340
+✔ city meshes are valid, front-facing and within one 16-bit mesh each (681.5747ms)
+✔ the city is 42-44 cm wide and the same every time (231.1879ms)
+✔ nothing solid pokes into the space where a hand is held (263.7392ms)
+✔ arcs start and end on their nodes (0.727ms)
+✔ spec case: partial echo, broken streak, exactly one success (34.9844ms)
+✔ same-site live hand cannot win; the other site can (4.0319ms)
+✔ an all-missing echo never wins (13.4703ms)
+✔ capture radius: 7.9 misses, 8.0 qualifies (10.1103ms)
+✔ streak carries across the loop wrap (5.0233ms)
+✔ dwell starts at 8 ticks and stores exactly 80 samples (6.6381ms)
+✔ movement and departures are kept, and samples are copies (8.8227ms)
+✔ under 1.5 s is discarded, 1.5 s is kept, retry works at once (8.2536ms)
+✔ lesson: finishes only after letting go (6.1296ms)
+✔ finale: second echo starts on the loop boundary; live hand finishes (11.9503ms)
+✔ finale: leaving during countdown cancels; undo keeps the first echo (14.9987ms)
+✔ finale is unsolvable with one echo (9.4224ms)
+✔ reachability stops at the first gap (0.9164ms)
+✔ anchor loss clears progress, freezes time, keeps echoes, aborts recording (0.744ms)
+✔ re-record and reset during recording and playback leave nothing behind (8.5246ms)
+✔ five full replays each succeed exactly once (15.8587ms)
+✔ render rate does not change the outcome (8.7295ms)
+✔ a long stall cannot count as holding (0.2661ms)
+✔ ghost pose blends neighbours but not gaps or the wrap (7.3474ms)
+✔ a second hand never takes over silently (0.4527ms)
+(node:28668) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ the lightning is named from the moment it strikes until the lesson starts, for long enough to read (16.2729ms)
+✔ the violet hand is introduced as the past self with the first echo, and only then (32.0761ms)
+✔ level 5 says the relay can't be repaired, that the route goes around it, and what kept the city connected (52.0694ms)
+✔ captions stay short: at most two lines of 46 characters, and the countdown never says 0 (58.7341ms)
+✔ finishing the lesson no longer plays the failure sound (11.9889ms)
+✔ every other sound still plays, the real failures included (19.902ms)
+✔ one bright button at a time: Next after level 2, New outage after the finale (8.8527ms)
+✔ while the fault is traced only the packets move: white, haloed, with a tail that a lost packet doesn't have (56.6714ms)
+✔ a red ring opens at the damaged relay for each lost packet, fades, and is never there without one (18.3449ms)
+✔ the way round is one unbroken amber row moving toward the hospital; the broken line stays broken, then steps back (12.0275ms)
+✔ five sessions in a row, with Start over between them, are identical (146.1874ms)
+vertices: River and bridge 13813, Far bank 15399, Market wing 9473, Transit wing 10589 centre 50687 total 99961
+board, cm: 60.2 x 44.1
+✔ every mesh fits a 16-bit index and has clean, front-facing triangles (144.0821ms)
+✔ the board is 1.4 x as wide and 1.5 x as deep, and grows only sideways and backwards (14.4168ms)
+✔ nothing new reaches into the space of a hand at a ring, or above the mast (16.6673ms)
+✔ the river stays between the old city and the far road, and buildings stand on land (1.134ms)
+✔ the same city every time (94.73ms)
+✔ the baked light map belongs to this exact city (12.0599ms)
+✔ without faults, the network agrees with the game for every way of holding the relays (24.4809ms)
+✔ a check stops where the fault is, and a second route goes round it (6.8624ms)
+✔ networks and faults that could not be played are refused (1.349ms)
+✔ a recorded attempt replays tick for tick, with pauses, an undo and both echoes (230.1431ms)
+✔ seeking lands on the same state from either direction (112.7192ms)
+✔ recordings are copies, are bounded, and can be forgotten (1.9618ms)
+✔ bones and the stand-in hand agree on the joint layout (22.8723ms)
+✔ the hand skin is well formed: two half weights on real bones, and a closed, outward surface (47.0489ms)
+✔ the stand-in hand shows its back to the player, with fingers apart (0.5974ms)
+✔ cursor ray meets relay height in front of the player only (4.2978ms)
+✔ the mouse is a hand over every relay but never over the buttons (0.6243ms)
+✔ the stand-in hand plays the whole of level two through the shared simulation (21.1652ms)
+✔ a lost hand keeps its claim for the full two seconds of ticks (0.5008ms)
+(node:26036) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ the outage takes the middle, the right and the hospital, stops traffic and water, and leaves the left side lit (452.0493ms)
+✔ the replay shows the city as it was, then what the fault did to it (154.2737ms)
+✔ nothing red is drawn on the network until the player finds the fault; then a cross marks it (135.9337ms)
+✔ the win: signal turns off toward the front, the districts and traffic return, and the broken relay stays broken (128.6932ms)
+✔ the solving pulse takes the way round and never touches the broken relay (124.593ms)
+✔ going back to the old levels leaves no line, ring, cross or packet of the new ones behind (240.2551ms)
+✔ nothing is created while playing: the object count is fixed (124.3726ms)
+✔ both new levels are valid networks, and the old three have no faults (7.5137ms)
+✔ fault propagation: everything beyond the broken relay goes dark, everything before it does not (4.3137ms)
+✔ the damaged relay blocks every way of using the main line, and only both front rings together get round it (4.4591ms)
+✔ hands are asked for at places a hand can tell apart (0.4873ms)
+✔ replay: packets arrive before the break, then every one of them ends at the broken relay (5.0004ms)
+✔ replay: packets stop because of the network, so another fault stops them somewhere else, and no fault stops none (11.3622ms)
+✔ replay: the same every time, and never needs more packets than it has (28.5826ms)
+✔ replay can be stopped, and watched again from the beginning, with nothing left over (38.3582ms)
+✔ the replay never names or marks the broken relay (25.7984ms)
+✔ a relay answers for itself: broken, passing the signal on, or fine but reached by nothing (3.8453ms)
+✔ correct identification takes a steady hand, then moves on to the way round (10.3093ms)
+✔ incorrect choices explain themselves, cost nothing, and don't repeat until the hand leaves (21.7226ms)
+✔ brushing past every ring identifies nothing (95.8012ms)
+✔ tracking loss in the outage, the replay and the inspection: all wait, and a half-filled ring is dropped (9.246ms)
+✔ holding the damaged relay carries nothing, records nothing, and says so (36.1235ms)
+✔ the way round works from either end, takes both rings, and the full hold (31.2783ms)
+✔ after the win the hospital is served by the way round, and the damaged relay is still offline (10.2816ms)
+✔ closing lines come in order (5.5731ms)
+✔ an echo that leaves its ring drops the connection, and it comes back with the loop (8.5273ms)
+✔ undo and re-record: the echo goes, the connection goes with it, and the level can still be won (9.3507ms)
+✔ tracking loss while rerouting keeps the echo and drops the connection (4.6264ms)
+✔ the player gets time to look before a ring is pointed out (8.9219ms)
+✔ a rerouted win can be recorded and replayed exactly, fault included (9.1349ms)
+✔ the outage is optional: it only starts from a restored city, and the first three levels never mention it (2.0857ms)
+✔ leaving goes back to the restored city from the inspection and from the way round (11.2881ms)
+✔ buttons pressed at the wrong time do nothing (4.4371ms)
+✔ restart after everything opens the first level with nothing left of the outage (8.5647ms)
+✔ the outage played five times in a row is identical and carries nothing over (27.8807ms)
+✔ whole game twice, old levels and new, with no stale network state between them (7.1983ms)
+✔ lines tell apart a wait for a hand, a sound line with nothing on it, and a broken one (0.7012ms)
+last win, seconds: {"lamps":0.02,"ambulance":1.85,"hospital":1.87,"offices":2.27,"homes":2.78,"water":2.92,"square":3.12,"waterHalfHeight":3.4,"crown":3.4,"traffic":3.95,"waterFull":4.15,"caption":6}
+first win, seconds: {"hospital":1.87,"hospitalFull":3.07,"caption":6}
+grand city, seconds: {"hospital":1.87,"deckStart":2.63,"deckMiddle":3.07,"deckEnd":3.5,"farLeft":3.62,"farMiddle":3.98,"farRight":4.38,"market":4.5,"interchange":4.75,"bus":4.95,"caption":6}
+(node:14532) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ last win: hospital, lamps, offices, homes, fountain, tower crown, then traffic, all before the caption (479.2762ms)
+✔ first win: only the hospital and its relays return (155.9951ms)
+✔ a second blackout clears everything the win restored, and the next win brings it back (134.772ms)
+✔ last win: light crosses the bridge, reaches the far bank group by group, then the market, the interchange and the bus (96.0625ms)
+✔ first win: the river stays the edge of the light (99.9725ms)
+✔ the outage runs market, bridge, far bank, interchange, and the hospital is last (92.6263ms)
+✔ traffic coasts to a stop in the blackout, never jumps, and gives way at the main roads (142.3588ms)
+✔ replay, start over and a second game put every added light and vehicle back in step (108.446ms)
+✔ whole story: opening, storm, lesson, two gaps, finale (41.5119ms)
+✔ nothing wins without input at any stage (67.1475ms)
+✔ short recording explains itself, then the next attempt works (12.1658ms)
+✔ leaving a recording early calls the hand back, as seen in the first mouse playtest (4.4358ms)
+✔ re-record clears the echo and the level is still winnable (4.5482ms)
+✔ five replays each restore exactly once and keep nothing (12.0354ms)
+✔ finale echoes that never overlap are called out, and undo recovers (6.8707ms)
+✔ shared hold wraps around the loop (0.4227ms)
+✔ tracking loss pauses play and says so; buttons ignore wrong stages (4.7957ms)
+ℹ tests 108
+ℹ suites 0
+ℹ pass 108
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2839.3177
