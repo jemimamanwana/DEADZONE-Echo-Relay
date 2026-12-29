@@ -1,0 +1,77 @@
+- !<AssetImportMetadata/deda32ff-3f2a-493e-880b-768175ac8e7f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 4403109d-a430-45e9-99e4-dfec9c786b0b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 4403109d-a430-45e9-99e4-dfec9c786b0b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0f6e8936-3d48-47c6-82ca-18d7d75fad72
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0f6e8936-3d48-47c6-82ca-18d7d75fad72>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e4b2f03c-aa92-469a-a11f-9e8b5a639ce4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    each: false
+    only: false
+    rounds: false
+    target: false
+    v1: false
+    v2: false
+    v3: false
+    v4: false
+    v5: false
+    v6: false
+    wait: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - target: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      wait: !<float> 12.000000
+      each: !<float> 2.000000
+      rounds: !<float> 3.000000
+      only: ""
+      v1: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      v2: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      v3: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      v4: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      v5: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      v6: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject target
+    - '// @input float wait = 14 {"hint":"Seconds to wait for the game to settle"}'
+    - '// @input float each = 1.6 {"hint":"Seconds per case and round"}'
+    - // @input float rounds = 2
+    - '// @input string only {"hint":"Which cases, by name, separated by commas. Empty = all"}'
+    - // @input Asset.Material v1
+    - // @input Asset.Material v2
+    - // @input Asset.Material v3
+    - // @input Asset.Material v4
+    - // @input Asset.Material v5
+    - // @input Asset.Material v6

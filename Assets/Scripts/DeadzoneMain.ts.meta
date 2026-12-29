@@ -1,0 +1,77 @@
+- !<AssetImportMetadata/41406576-9081-4c85-bf38-8c8700fd5204>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 2eac0cb0-8fa7-4fc5-83f4-6e2bf7f982e3
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 2eac0cb0-8fa7-4fc5-83f4-6e2bf7f982e3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f353f149-88a8-4e90-97fc-f39b9e6c29de
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f353f149-88a8-4e90-97fc-f39b9e6c29de>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: cdf539c7-c310-45f7-bf48-6703249fd5b3
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    cityMaterial: false
+    font: false
+    glowMaterial: false
+    grainMap: false
+    lightMap: false
+    lightsMaterial: false
+    logEvents: false
+    loseTrackingAt: false
+    sound: false
+    startRestored: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cityMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      lightsMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      glowMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      lightMap: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      grainMap: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      font: !<reference.Font> 00000000-0000-0000-0000-000000000000
+      sound: true
+      logEvents: false
+      loseTrackingAt: !<float> 0.000000
+      startRestored: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject cameraObject
+    - // @input Asset.Material cityMaterial
+    - // @input Asset.Material lightsMaterial
+    - // @input Asset.Material glowMaterial
+    - '// @input Asset.Texture lightMap {"hint":"Baked by tools/bake-light.mts"}'
+    - '// @input Asset.Texture grainMap {"hint":"Made by tools/make-grain.py"}'
+    - // @input Asset.Font font
+    - '// @input bool sound = true {"hint":"Sound effects and city hum"}'
+    - '// @input bool logEvents {"hint":"Testing: print story events, frame rate and object count to the Logger"}'
+    - '// @input float loseTrackingAt {"hint":"Testing: seconds after start at which tracking is lost for 3 s. 0 = never"}'
+    - '// @input bool startRestored {"hint":"Testing: open on the restored city, so the optional outage can be started at once"}'

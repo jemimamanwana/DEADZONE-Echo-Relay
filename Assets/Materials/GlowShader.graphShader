@@ -1,0 +1,259 @@
+SchemaVersion: 1
+Nodes:
+  ChildNodes:
+    Node10:
+      DependencyIndex: 10
+      LevelID: 10
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: baseColor
+        SortIndex:
+          Variable: 1
+        Step:
+          Variable: 0.009999999776482582
+        Title:
+          String: Base Color
+        Tooltip:
+          String: ""
+      PositionX: -313
+      PositionY: 176
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Base Color
+    Node11:
+      DependencyIndex: 11
+      LevelID: 11
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 1.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: shape
+        SortIndex:
+          Variable: 1
+        Step:
+          Variable: 0.009999999776482582
+        Title:
+          String: Shape
+        Tooltip:
+          String: ""
+      PositionX: -313
+      PositionY: 316
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: Shape
+    Node2:
+      DependencyIndex: 2
+      LevelID: 0
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Code:
+          ClassType1: TEXT
+          String: |-
+            input_vec4 in_baseColor;
+            input_vec4 in_shape;
+            output_vec4 result;
+            
+            void main()
+            {
+            	vec4 c = system.getSurfaceColor();
+            	vec2 uv = system.getSurfaceUVCoord0();
+            	vec3 n = normalize(system.getSurfaceNormalWorldSpace());
+            	vec3 v = normalize(system.getCameraPosition() - system.getSurfacePositionWorldSpace());
+            	float t = system.getTimeElapsed();
+            	float mode = in_shape.x;
+            	float amount = in_shape.y;
+            	float dash = in_shape.z;
+            	float speed = in_shape.w;
+            	vec3 rgb = in_baseColor.rgb * c.rgb;
+            	float a = in_baseColor.a * c.a;
+            	float facing = abs(dot(n, v));
+            	if (mode < 0.5) {
+            	} else if (mode < 1.5) {
+            		float key = 0.5 + 0.5 * dot(n, vec3(-0.30, 0.80, 0.52));
+            		float rim = pow(1.0 - facing, 2.2);
+            		float d = (uv.x - fract(t * speed) * 1.7 + 0.35) * 5.0;
+            		float sweep = speed > 0.001 ? exp(-d * d) : 0.0;
+            		rgb *= 0.13 + 0.42 * key * key + 0.45 * rim + 0.35 * sweep;
+            	} else if (mode < 2.5) {
+            		float s = fract(uv.x * dash - t * speed);
+            		float head = pow(s, 9.0);
+            		float reached = step(uv.x, amount);
+            		float tip = smoothstep(amount - 0.10, amount, uv.x) * reached * (1.0 - step(0.999, amount));
+            		rgb = mix(rgb, vec3(1.0), clamp(head * 0.75 + tip, 0.0, 1.0));
+            		a *= reached * clamp(0.62 + head + tip, 0.0, 1.0);
+            	} else if (mode < 3.5) {
+            		float jitter = system.getRandomFloat(vec2(floor(t * 5.0), dash) * 31.7) * 0.05;
+            		float d = step(0.42, fract(uv.x * dash));
+            		float gap = smoothstep(0.05, 0.16, abs(uv.x - amount + jitter));
+            		a *= d * gap * (0.62 + 0.18 * sin(t * 2.4 + uv.x * 9.0));
+            	} else if (mode < 4.5) {
+            		float filled = step(uv.x, amount);
+            		float d = dash < 0.5 ? 1.0 : step(0.36, fract(uv.x * dash - t * speed));
+            		a *= mix(0.30 * d, 1.0, filled);
+            		rgb = mix(rgb, vec3(1.0), filled * smoothstep(amount - 0.04, amount, uv.x) * 0.8 * step(0.001, amount) * step(amount, 0.999));
+            	} else {
+            		float d = step(0.36, fract(uv.x * dash - t * speed));
+            		a *= d;
+            	}
+            	result = vec4(rgb, clamp(a, 0.0, 1.0));
+            }
+        CustomCodeNodeAsset:
+          ClassType1: REFUID
+          String: ""
+        Description:
+          ClassType1: TEXT
+          String: ""
+        Examples:
+          ItemIndex: 0
+          ItemList: "Custom : Input/Output/Global Types : Extra Functions : Procedural Execution : Lighting Loop : System Built-In Values/Functions"
+        ID:
+          Variable: 0
+        Locked:
+          Variable: false
+        Stage:
+          ItemIndex: 1
+          ItemList: "Vertex : Pixel"
+        Title:
+          String: Custom Code
+        UseExternalFile:
+          Variable: false
+        in_baseColor:
+          Connection0:
+            NodeLevelID: 10
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        in_shape:
+          Connection0:
+            NodeLevelID: 11
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ngs_Height:
+          Variable: 400
+        ngs_Version:
+          String: 0.1.0
+        result:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+      PositionX: -59
+      PositionY: 91
+      TemplateID: node_util_custom
+      TemplateVersionMinor: 2
+      Title1: Custom Code
+    Node3:
+      CommentSizeX: 0
+      CommentSizeY: 0
+      DependencyIndex: 3
+      LevelID: 4
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Depth:
+          Variable: 1.0
+        DepthMode:
+          ItemIndex: 0
+          ItemList: "Non-Linear - Normalized [0 to 1] : Linear - Normalized [-1 to 1] : View Space - Non-Normalized [-near to -far]"
+        DontFreezeSpec:
+          Variable: false
+        FinalColor:
+          ClassType1: COLOR
+          Connection0:
+            NodeLevelID: 0
+            PortID: result
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor1:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor2:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        FinalColor3:
+          ClassType1: COLOR
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        GSplatPointSize:
+          Variable: 0.0
+        GSplatRotation:
+          Variable: [0.0, 0.0, 0.0, 1.0]
+        GSplatScale:
+          Variable: [0.0, 0.0, 0.0]
+        Motion Vector Pass:
+          ItemIndex: 0
+          ItemList: "Write Velocity and Depth : Discard Velocity but Write Depth : Discard Velocity and Depth"
+        Negative:
+          Variable: false
+        PrevWorldPosition:
+          Variable: [0.0, 0.0, 0.0]
+        RayDirection:
+          Variable: [0.0, 1.0, 0.0]
+        RayOrigin:
+          Variable: [0.0, 0.0, 0.0]
+        ShowPrevPos:
+          Variable: false
+        Targets:
+          ItemIndex: 0
+          ItemList: "1 : 2 : 3 : 4"
+        Type:
+          ItemIndex: 0
+          ItemList: "3D : Post Effect : Hair : Gaussian Splatting"
+        WorldNormal:
+          Variable: [0.0, 1.0, 0.0]
+        WorldPosition:
+          Variable: [0.0, 0.0, 0.0]
+        WorldTangent:
+          Variable: [0.0, 0.0, 1.0]
+        WriteDepth:
+          Variable: false
+      PositionX: 220
+      PositionY: 90
+      TemplateID: nodes_main_graph
+      Title1: Shader
+      Title2: 3D
+  IsSubGraph0: true
+  IsSubGraph1: true
+  IsSubGraph2: true
+  IsSubGraph3: true
+  LevelID: 0
+  NodeType: 3
+  PositionX: 0
+  PositionY: 0
+  TemplateID: nodes_main_subgraph
+  Title1: ""
+SystemID: dev.snap.shaders

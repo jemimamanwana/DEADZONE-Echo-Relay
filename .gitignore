@@ -1,0 +1,51 @@
+# BEGIN Lens Studio managed Agents-Docs block
+.mcp.json
+.cursor/mcp.json
+.vscode/mcp.json
+.codex/config.toml
+.claude/settings.local.json
+ls-live-instance.json
+ls-live-instance.json.tmp
+# END Lens Studio managed Agents-Docs block
+
+# Generated or machine-specific
+Cache/
+Support/
+Workspaces/
+PluginsUserPreferences/
+.checkpoints/
+.clad/
+.run/
+.font_tmp/
+.vscode/
+.virtual-scene*.json
+*.lock
+
+# Added by Lens Studio (LEAF plugin)
+leaf_plugin_settings.json
+Plugins/
+
+# Keys
+*.pem
+*.key
+.env*
+
+# Python leftovers
+__pycache__/
+
+# Review packages and working captures. The final set is devpost/media/submission/.
+*.zip
+devpost/media/antialiasing/
+devpost/media/city-art/
+devpost/media/final-polish/*
+!devpost/media/final-polish/*.md
+devpost/media/grand-city/
+devpost/media/realism/*
+!devpost/media/realism/final/
+devpost/media/redesign/
+devpost/media/stages/
+devpost/media/walkthrough-2.0/
+devpost/media/recovery/*
+!devpost/media/recovery/still-*
+!devpost/media/recovery/README.md
+devpost/media/submission/clips/
