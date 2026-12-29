@@ -5,6 +5,19 @@
 ## Which build to submit
 **`26-DEADZONE-SUBMISSION-CANDIDATE`**, protected. Fallbacks, also protected: `25-2.0-playable`, then `22-steadier-lines-2.0-groundwork`.
 
+## The hackathon
+Learn AR with SPECS, **Round 3**: [site](https://learn-specs.devpost.com/), [official rules](https://learn-specs.devpost.com/rules). Dates and requirements checked by the creator on the official site, 29 December 2026.
+
+**Submissions: 22 December 2026 to 25 January 2027, 5 PM EST (22:00 UTC).** Listings that say 9 November 2026 mean Round 1.
+
+| Required | Status |
+|---|---|
+| Demo video under two minutes, a real Lens Studio Preview screen recording | Not recorded. Plan: [DEMO.md](DEMO.md) |
+| Video public on YouTube | Not done |
+| GitHub, GitLab or Bitbucket repository | Local repository ready, not published |
+| Lens Studio project files | In the repository |
+| Planning documents in the root `devpost` folder | [design-brief.md](devpost/design-brief.md), with an [index](devpost/README.md) of the other plans |
+
 ## What the final pass changed
 - Packets are larger and white with a tail, a red ring opens where the signal is lost, and the way round is one dashed amber line. Lines are slightly thicker, as in the approved prototype.
 - Captions say that lightning caused the outage, that the violet hand is your past self, and that the damaged relay can't be repaired.
@@ -16,9 +29,9 @@ Results and gaps: top of [QA.md](QA.md). Pictures: `devpost/media/submission/`. 
 
 ## Next, for the creator
 1. Finish the first lesson once with sound on. Audio playback was confirmed by the creator in an earlier build; the latest sound fix has not been heard.
-2. Record the video: [DEMO.md](DEMO.md).
-3. Fill in the bracketed parts of `devpost/submission-draft.md` in your own words, and check the Devpost rules and deadline.
-4. Give the word to publish the repository, and choose a licence for it if others may reuse the code.
+2. Record the video, under two minutes, and upload it to YouTube as public: [DEMO.md](DEMO.md).
+3. Fill in the bracketed parts of `devpost/submission-draft.md` in your own words.
+4. Give the word to publish the repository on GitHub, GitLab or Bitbucket, and choose a licence for it if others may reuse the code.
 
 ## If the city's shape changes
 Rebake the light, or a test fails: `node --experimental-strip-types --import ./tests/resolve.mjs tools/bake-light.mts`. The shader is edited in `tools/shader/city.glsl`, then `python tools/make-shader.py`.

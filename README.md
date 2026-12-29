@@ -2,7 +2,7 @@
 
 **A blackout has cut off a miniature city. Your only teammate is you, four seconds ago.**
 
-DEADZONE is an augmented reality puzzle for SPECS, built in Lens Studio. A small city stands on your table. Lightning knocks out its signal network, and your hand becomes the missing piece: hold it in a broken relay and the signal flows through you. But every link has to hold at once, and you only have one hand to give. So you record it. Hold a relay for four seconds and you leave a violet **echo** of your past self, looping where you left it. Then you move on and work beside yourself.
+DEADZONE is an augmented reality puzzle for SPECS, built in Lens Studio for [Learn AR with SPECS](https://learn-specs.devpost.com/), Round 3. A small city stands on your table. Lightning knocks out its signal network, and your hand becomes the missing piece: hold it in a broken relay and the signal flows through you. But every link has to hold at once, and you only have one hand to give. So you record it. Hold a relay for four seconds and you leave a violet **echo** of your past self, looping where you left it. Then you move on and work beside yourself.
 
 ![The whole city back online](devpost/media/submission/01-complete-city.jpg)
 
@@ -85,7 +85,7 @@ hand or mouse → HandInput → Story → EchoCore / Outage → Network
 | `tests/leaf/`, `Assets/LeafTests/` | The same LEAF scenarios twice: a safe copy, and the one Lens Studio runs |
 | `Assets/Profiling/` | The speed probe. Not used by the scene |
 | `tools/` | Scripts that made the baked light, grain, shader and sounds |
-| `devpost/` | The approved [design brief](devpost/design-brief.md), the write-up and the final pictures. Video clips are not in the repository, for size |
+| `devpost/` | The approved [design brief](devpost/design-brief.md), an [index of the planning documents](devpost/README.md), the write-up and the final pictures. Video clips are not in the repository, for size |
 
 More: [DEADZONE-2.0-Architecture.md](DEADZONE-2.0-Architecture.md), [design of levels 4 and 5](DEADZONE-2.0-PLAN.md), [the original spec](ECHO-RELAY.md).
 

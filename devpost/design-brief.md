@@ -90,3 +90,5 @@ This part is for you, after CLAD finishes.
 
 ---
 *Added 29 December 2026: this is the approved brief for the original three levels, kept as written. Levels 4 and 5 are described in [DEADZONE-2.0-PLAN.md](../DEADZONE-2.0-PLAN.md).*
+
+*Added 29 December 2026: step 7 above says "under 3 minutes". The Round 3 rules say under **two** minutes; follow [DEMO.md](../DEMO.md).*

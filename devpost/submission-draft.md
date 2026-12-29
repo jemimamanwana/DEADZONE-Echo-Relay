@@ -2,6 +2,10 @@
 
 *A draft for the creator to check and put into their own words. Replace everything in [brackets].*
 
+**For:** Learn AR with SPECS, Round 3. Closes 25 January 2027, 5 PM EST (22:00 UTC).
+**Video:** [public YouTube link, under two minutes, Lens Studio Preview screen recording]
+**Repository:** [public GitHub, GitLab or Bitbucket link]
+
 ## Tagline
 Your only teammate is you, four seconds ago.
 

@@ -1,6 +1,8 @@
-# Demo video plan: 110 seconds
+# Demo video plan: 110 seconds, hard limit 2 minutes
 
 No video has been recorded yet. This is the shot list.
+
+**Rules for the video (Learn AR with SPECS, Round 3):** under two minutes, public on YouTube, and a real screen recording of Lens Studio Preview. Aim for 1:50, so the upload can't tip over 2:00. Check the length YouTube shows after uploading.
 
 **Before recording:** open the Preview large (the Evening Room scene shows the city best), look down about 20 degrees so the caption and the whole city are in view, turn system sound on, and rehearse the run twice.
 
@@ -16,7 +18,7 @@ No video has been recorded yet. This is the shot list.
 | 1:35–1:45 | Light rolls out from the hospital, ambulance arriving. *Whole city online* | Let it breathe. |
 | 1:45–1:50 | Caption: **Shown in Lens Studio Preview. A mouse stands in for the hand.** | "[Your own sentence: what you learned making this.]" |
 
-**Optional ending, about 25 s more** (check the length limit first): press the bright **New outage** button. Show the replay until a red ring opens where a packet is lost, find the damaged relay, the amber dashed way round, then the echo and live hand on the front rings. End on *Your alternative route kept the city connected*, with the red cross still in view. Ready clips of every level are on the creator's computer, in `devpost/media/submission/clips`, not in the repository. For an opening or closing shot, use the complete-city picture, `devpost/media/submission/01-complete-city.jpg`: it is for promotion only, the game itself is played closer.
+**Optional ending with levels 4 and 5, about 25 s.** It doesn't fit on top of the plan above: that would be 2:15. To make room, cut the failed attempt (0:32, 8 s), the walk around the city (1:00, 8 s) and the first recording of the finale (about 9 s), which keeps the total at 1:50. Then: press the bright **New outage** button. Show the replay until a red ring opens where a packet is lost, find the damaged relay, the amber dashed way round, then the echo and live hand on the front rings. End on *Your alternative route kept the city connected*, with the red cross still in view. Ready clips of every level are on the creator's computer, in `devpost/media/submission/clips`, not in the repository. Use the complete-city picture, `devpost/media/submission/01-complete-city.jpg`, as the Devpost cover or YouTube thumbnail, not inside the video, which should be Preview recording only.
 
 **Be upfront about:** it's Preview, not glasses; the mouse stands in for the hand. The on-screen label says so. Don't crop it out.
 
