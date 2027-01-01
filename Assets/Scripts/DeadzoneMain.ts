@@ -174,6 +174,7 @@ export class DeadzoneMain extends BaseScriptComponent {
     this.liveView.draw(now, CYAN, now ? this.liveOpacity : 0, 0.9, 0);
     const onSite = occupiedSite(now, story.advanced ? story.level.sites : FINALE.sites); // where the hand is, even while play is paused
     this.input.hidePointer(onSite !== null);
+    this.input.hold(onSite !== null);
 
     // After the last connection the loop has stopped, so keep the echoes moving while the pulse passes through them.
     const finished = game.phase === "complete", since = story.stageTicks / TICK_HZ;

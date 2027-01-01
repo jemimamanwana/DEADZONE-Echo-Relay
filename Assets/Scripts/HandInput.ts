@@ -7,7 +7,8 @@ import { CursorControllerProvider } from "InteractionKit.lspkg/Providers/CursorC
 import type TrackedHand from "InteractionKit.lspkg/Providers/HandInputData/TrackedHand";
 import { HandLock } from "./EchoCore";
 import type { HandSample, MaybeHand, Point } from "./EchoCore";
-import { JOINTS, overCity, previewHand, rayToHeight } from "./HandPose";
+import { JOINTS, PROXY_SIZE, overCity, previewHand, rayToHeight } from "./HandPose";
+import { approach, smooth } from "./Render";
 
 const RELAY_HEIGHT = 8;
 
@@ -20,6 +21,9 @@ export class HandInput {
   private readonly editor = global.deviceInfoSystem.isEditor();
   private cursor: vec2 | null = null;
   private shown: Point | null = null;
+  /** How closed the stand-in hand is. Looks only: the game reads the palm. A tracked hand keeps its real fingers. */
+  private grip = 0;
+  private holding = false;
   private toCity: mat4 = mat4.identity();
   private hidden: Array<{ release(): void }> = [];
 
@@ -40,11 +44,15 @@ export class HandInput {
   update(deltaSeconds: number): void {
     if (!this.editor) return;
     const target = this.cursorOnCity();
-    if (!target) { this.shown = null; return; }
+    if (!target) { this.shown = null; this.grip = 0; return; }
+    this.grip = approach(this.grip, this.holding ? 1 : 0, deltaSeconds * (this.holding ? 3.2 : 4.5));
     if (!this.shown) { this.shown = target; return; }
     const k = 1 - Math.exp(-deltaSeconds * 16);
     this.shown = { x: this.shown.x + (target.x - this.shown.x) * k, y: target.y, z: this.shown.z + (target.z - this.shown.z) * k };
   }
+
+  /** The stand-in hand closes while it is on a relay, and opens when it leaves. */
+  hold(on: boolean): void { this.holding = on; }
 
   /** While a palm rests on a relay, InteractionKit's pointer dot steps aside. Everywhere else it stays, for aiming and buttons. */
   hidePointer(hide: boolean): void {
@@ -61,16 +69,18 @@ export class HandInput {
     }
     if (this.shown) {
       if (!this.usingPreview) { this.lock.reset(); this.usingPreview = true; }
-      return previewHand(this.shown, getTime());
+      return this.standIn(this.shown);
     }
     return this.usingPreview ? null : this.lock.select(null, null, mayChangeHand);
   }
 
   /** The followed hand as it is this frame, for drawing only. Leaves the hand lock untouched. */
   peek(): MaybeHand {
-    if (this.usingPreview) return this.shown ? previewHand(this.shown, getTime()) : null;
+    if (this.usingPreview) return this.shown ? this.standIn(this.shown) : null;
     return this.lock.side === "left" ? this.tracked(this.left) : this.lock.side === "right" ? this.tracked(this.right) : null;
   }
+
+  private standIn(at: Point): HandSample { return previewHand(at, getTime(), PROXY_SIZE, smooth(this.grip)); }
 
   private tracked(hand: TrackedHand): HandSample | null {
     if (!hand.isTracked()) return null;

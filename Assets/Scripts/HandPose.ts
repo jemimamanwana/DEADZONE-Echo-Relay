@@ -37,15 +37,48 @@ const TILT = 0.95;
 /** Drawn size of the stand-in hand. Tracked hands are never resized, and the palm, which is all the game reads, never moves. */
 export const PROXY_SIZE = 0.6375;
 
-/** Stand-in hand for the Preview mouse. `time` gives the fingers a little life. The palm stays exactly where it's told. */
-export function previewHand(palm: Point, time: number, scale = PROXY_SIZE): HandSample {
-  const c = Math.cos(TILT), s = Math.sin(TILT);
-  const joints = REST.map(([x, y, z], i): Point => {
-    const finger = i === 0 ? 0 : Math.floor((i - 1) / 4), along = i === 0 ? 0 : (i - 1) % 4;
-    const curl = Math.sin(time * 1.9 + finger * 0.8) * 0.2 * along, spread = Math.sin(time * 1.1 + finger) * 0.06 * along;
-    const h = y + curl;
-    return { x: palm.x + (x + spread) * scale, y: palm.y + (h * c - z * s) * scale, z: palm.z + (z * c + h * s) * scale };
+/** How far each finger joint bends around a relay, in radians: knuckle, middle, upper. Index to pinky. */
+const CLOSED = [[0.46, 0.84, 0.46], [0.54, 0.92, 0.50], [0.62, 0.98, 0.52], [0.70, 1.02, 0.54]];
+/** Directions of the thumb's three bones when it swings under the palm to meet the fingers. */
+const THUMB_CLOSED: Array<[number, number, number]> = [[-0.62, -0.58, -0.53], [-0.20, -0.66, -0.72], [0.16, -0.50, -0.85]];
+/** A closing hand leans over the relay and turns its thumb side to the player, so the grip is seen and not hidden behind the knuckles. */
+const LEAN = 0.10, ROLL = -0.35, TURN = -0.62;
+/** A closing hand is drawn a little back from the palm point, so the relay sits inside the grip. Share of the way from palm to grip. */
+const INTO_GRIP = 0.68;
+
+const unit = (x: number, y: number, z: number): [number, number, number] => { const l = Math.sqrt(x * x + y * y + z * z); return [x / l, y / l, z / l]; };
+const mix = (a: number, b: number, k: number): number => a + (b - a) * k;
+
+/** Stand-in hand for the Preview mouse. `grip` closes it, 0 to 1. `time` gives the fingers a little life. The palm stays exactly where it's told. */
+export function previewHand(palm: Point, time: number, scale = PROXY_SIZE, grip = 0): HandSample {
+  // Every bone turns from its open direction to its closed one and keeps its length. At grip 0 this is the open hand, unchanged.
+  const at: Array<[number, number, number]> = [REST[0]];
+  for (let i = 1; i < REST.length; i++) {
+    const finger = Math.floor((i - 1) / 4), along = (i - 1) % 4, q = REST[i];
+    if (along === 0) { at[i] = finger === 0 ? [mix(q[0], -2.0, grip), mix(q[1], -1.1, grip), q[2]] : q; continue; }
+    const p = REST[i - 1], from = at[i - 1], x = q[0] - p[0], y = q[1] - p[1], z = q[2] - p[2], length = Math.sqrt(x * x + y * y + z * z);
+    let d: [number, number, number];
+    if (finger === 0) {
+      const shut = THUMB_CLOSED[along - 1];
+      d = unit(mix(x / length, shut[0], grip), mix(y / length, shut[1], grip), mix(z / length, shut[2], grip));
+    } else {
+      // Fingers don't close in step: the pinky leads and the index follows. Spread fingers draw together as they close.
+      const f = finger - 1, late = Math.min(1, Math.max(0, grip * 1.3 - (3 - f) * 0.1)), shut = CLOSED[f].slice(0, along).reduce((sum, v) => sum + v, 0);
+      const spread = Math.atan2(x, -z) * (1 - 0.7 * grip), bend = mix(Math.asin(-y / length), shut + Math.sin(time * 1.9 + f * 0.8) * 0.02 * along, late);
+      d = [Math.sin(spread) * Math.cos(bend), -Math.sin(bend), -Math.cos(spread) * Math.cos(bend)];
+    }
+    at[i] = [from[0] + d[0] * length, from[1] + d[1] * length, from[2] + d[2] * length];
+  }
+  const tilt = TILT - LEAN * grip, c = Math.cos(tilt), s = Math.sin(tilt), cr = Math.cos(ROLL * grip), sr = Math.sin(ROLL * grip), ct = Math.cos(TURN * grip), st = Math.sin(TURN * grip);
+  const joints = at.map(([rx, ry, z0], i): Point => {
+    const finger = i === 0 ? 0 : Math.floor((i - 1) / 4), along = i === 0 ? 0 : (i - 1) % 4, loose = (1 - grip) * along;
+    const x0 = rx + Math.sin(time * 1.1 + finger) * 0.06 * loose, y0 = ry + Math.sin(time * 1.9 + finger * 0.8) * 0.2 * loose;
+    const x1 = x0 * cr - y0 * sr, y1 = x0 * sr + y0 * cr, y = y1 * c - z0 * s, z = z0 * c + y1 * s;
+    return { x: palm.x + (x1 * ct - z * st) * scale, y: palm.y + y * scale, z: palm.z + (z * ct + x1 * st) * scale };
   });
+  // Halfway between the thumb tip and the bent middle finger is where a hand holds things.
+  const a = joints[4], b = joints[11], k = INTO_GRIP * grip * 0.5, dx = (a.x + b.x - 2 * palm.x) * k, dy = (a.y + b.y - 2 * palm.y) * k, dz = (a.z + b.z - 2 * palm.z) * k;
+  for (const j of joints) { j.x -= dx; j.y -= dy; j.z -= dz; }
   return { palm: { ...palm }, joints };
 }
 

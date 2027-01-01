@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { BONES, JOINTS, overCity, previewHand, rayToHeight } from "../Assets/Scripts/HandPose.ts";
+import { BONES, JOINTS, PROXY_SIZE, overCity, previewHand, rayToHeight } from "../Assets/Scripts/HandPose.ts";
 import { HAND_STRIDE, buildHand } from "../Assets/Scripts/HandMesh.ts";
 import { Story } from "../Assets/Scripts/Story.ts";
 import { HandLock, HAND_RELEASE_TICKS, TICK_HZ } from "../Assets/Scripts/EchoCore.ts";
@@ -74,4 +74,50 @@ test("a lost hand keeps its claim for the full two seconds of ticks", () => {
   lock.select(null, h, true); let n = 0;
   while (!lock.select(h, null, true)) n++;
   assert.ok(n >= HAND_RELEASE_TICKS - 1, `${n}`);
+});
+
+test("closing the stand-in hand never moves the palm the game reads, and keeps every bone its length", () => {
+  const palm = { x: -12, y: 8, z: 0 }, d = (h: any, b: any) => Math.hypot(h.joints[b.from].x - h.joints[b.to].x, h.joints[b.from].y - h.joints[b.to].y, h.joints[b.from].z - h.joints[b.to].z);
+  const open = previewHand(palm, 0, PROXY_SIZE, 0);
+  for (const grip of [0.25, 0.5, 0.75, 1]) for (const time of [0, 1.3, 7.7]) {
+    const h = previewHand(palm, time, PROXY_SIZE, grip);
+    assert.deepEqual(h.palm, palm); assert.equal(h.joints.length, 21);
+    for (const b of BONES.filter((b) => b.from !== 0)) assert.ok(Math.abs(d(h, b) - d(open, b)) < 0.25, `${b.from}-${b.to}`);
+  }
+});
+
+test("a closed hand is a grip: fingertips come back toward the thumb, and the relay is inside it", () => {
+  const relay = { x: 0, y: 8, z: 0 }, gap = (p: any, q: any) => Math.hypot(p.x - q.x, p.y - q.y, p.z - q.z);
+  const open = previewHand(relay, 0).joints, shut = previewHand(relay, 0, PROXY_SIZE, 1).joints;
+  for (const tip of [8, 12, 16, 20]) assert.ok(gap(shut[tip], shut[0]) < 0.85 * gap(open[tip], open[0]), `fingertip ${tip}`);
+  assert.ok(gap(shut[4], shut[8]) < 0.75 * gap(open[4], open[8]), "thumb meets index");
+  const hold = { x: (shut[4].x + shut[11].x) / 2, y: (shut[4].y + shut[11].y) / 2, z: (shut[4].z + shut[11].z) / 2 };
+  assert.ok(gap(hold, relay) < 1.6, `${gap(hold, relay)}`);
+});
+
+test("the hand closes smoothly, with no jump", () => {
+  let last = previewHand({ x: 0, y: 8, z: 0 }, 0).joints;
+  for (let i = 1; i <= 20; i++) { const j = previewHand({ x: 0, y: 8, z: 0 }, 0, PROXY_SIZE, i / 20).joints; j.forEach((p, k) => assert.ok(Math.hypot(p.x - last[k].x, p.y - last[k].y, p.z - last[k].z) < 0.7, `joint ${k}`)); last = j; }
+});
+
+test("all five levels play the same whether the stand-in hand is open or closes on the relay", () => {
+  const play = (closes: boolean) => {
+    const s = new Story(), log: string[] = []; let t = 0, grip = 0;
+    const run = (at: { x: number; z: number } | null, done: () => boolean) => {
+      for (let n = 0; !done(); n++) {
+        assert.ok(n < 3000, `stuck: ${s.stage}`);
+        grip = closes && at ? Math.min(1, grip + 0.16) : 0;
+        s.tick(at && previewHand({ x: at.x, y: 8, z: at.z }, t++ / TICK_HZ, PROXY_SIZE, grip));
+        for (const e of s.drainEvents()) log.push(`${t} ${s.stage} ${e}`);
+      }
+    };
+    const L = { x: -12, z: 0 }, R = { x: 12, z: 0 }, M = { x: 0, z: -8 }, W = { x: -5, z: 4 }, E = { x: 5, z: 4 };
+    run(null, () => s.stage === "lesson"); run(L, () => s.game.phase === "release"); run(null, () => s.stage === "two-gaps");
+    run(L, () => s.game.echoes.length === 1); run(R, () => s.buttons.next); s.next();
+    run(L, () => s.game.echoes.length === 1); run(M, () => s.game.echoes.length === 2); run(R, () => s.buttons.outage); s.startOutage();
+    run(null, () => s.stage === "diagnose"); run(M, () => s.stage === "reroute"); run(null, () => s.stageTicks > 5);
+    run(W, () => s.game.echoes.length === 1); run(E, () => s.stage === "restored");
+    return log;
+  };
+  const open = play(false); assert.ok(open.length > 20); assert.deepEqual(play(true), open);
 });
