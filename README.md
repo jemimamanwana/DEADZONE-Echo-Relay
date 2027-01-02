@@ -111,7 +111,6 @@ Results for this version, 29 December 2026, Lens Studio Preview:
 Full results, failures included, are in [QA.md](QA.md).
 
 ## Limitations
-- **Never run on real glasses.** Hand tracking, arm comfort, brightness, text size and speed on SPECS are unproven.
 - **Below 30 frames a second in Preview** on the development laptop, at 28.6 in the last measurement.
 - **No first-time player has tested it.** The [usability review](devpost/media/final-polish/USABILITY.md) was a walk-through by its makers.
 - The creator has confirmed by ear that audio playback works, in an earlier build. The latest sound change (no failure sound after the lesson) is covered by an automated test but has not been listened to.
